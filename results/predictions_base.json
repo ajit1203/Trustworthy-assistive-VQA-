@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 179765,
+    "caption": "The image shows a classic Honda motorcycle parked on a grassy area. The motorcycle is positioned facing the left side of the image. Here are the details:\n\n1. **Motorcycle**: The motorcycle is a Honda CB350, identifiable by the \"CB350\" branding on the side of the seat and the engine. The motorcycle has a classic design with a black seat and a chrome exhaust pipe. The front wheel is visible, and the handlebars are straight and tall.\n\n2. **Exterior**: The motorcycle has a black seat with a quilted pattern, and the seat is supported by a chrome frame. The seat is cushioned and appears to be made of leather or a similar material. The handlebars are straight and have",
+    "ground_truth": "A black Honda motorcycle parked in front of a garage."
+  },
+  {
+    "image_id": 190236,
+    "caption": "The image depicts a cluttered office workspace. The room is dominated by a large desk that has multiple computer monitors, keyboards, and mice. There are at least three computer monitors visible, with one on the left, one in the center, and one on the right. The desk is also equipped with a laptop, a printer, and a few other office supplies.\n\nIn addition to the desk, there is a chair positioned in front of the desk, and a second chair is placed further back in the room. The room appears to be a typical office setting, with various items scattered around, including a few boxes, a bottle, and a few other miscellaneous objects. \n\nThe room is furnished with a large refrigerator, which is located on the left side",
+    "ground_truth": "An office cubicle with four different types of computers."
+  },
+  {
+    "image_id": 331352,
+    "caption": "The image depicts a modern, compact toilet with a sleek design. The toilet is white and appears to be made of a durable material, likely porcelain or ceramic. It has a rectangular shape with a lid that is closed, indicating that it is in use. The toilet is equipped with a control panel on the left side, which likely includes buttons for flushing, bidet, and other functions. \n\nThe toilet is placed on a tiled floor, which is covered with a patterned tile design featuring a combination of yellow and green colors. The floor tiles are arranged in a grid pattern, providing a clean and organized look. \n\nTo the left of the toilet, there is a small, silver-colored shower head attached to the wall. This shower head is likely",
+    "ground_truth": "A small closed toilet in a cramped space."
+  },
+  {
+    "image_id": 517069,
+    "caption": "The image depicts a city street scene with several notable elements. In the foreground, there is a woman sitting on a bench, facing away from the camera. She is wearing a striped shirt and appears to be waiting for a bus. The bench is situated on the sidewalk, and there is a handbag placed on it.\n\nTo the right of the woman, there is another person standing on the sidewalk. This person is wearing a light-colored coat and appears to be engaged in conversation with the woman. The background of the image shows a busy street with several cars parked along the curb. \n\nIn the mid-ground, there is a tall building with a modern architectural style, featuring numerous windows and a sleek design. The building is part of a larger urban area",
+    "ground_truth": "Two women waiting at a bench next to a street."
+  },
+  {
+    "image_id": 182417,
+    "caption": "The image depicts a dessert plate on a wooden table, likely set outdoors, given the presence of a glass of water and a clear view of the water in the background. The dessert appears to be a slice of cheesecake, topped with a dollop of whipped cream and a decorative element that resembles a honeycomb or a honeycomb structure. The cheesecake slice is placed on a white plate, which is also adorned with a small amount of honey or a similar substance, likely drizzled or spread over the dessert.\n\nThere are two spoons on the plate, one on each side of the dessert. The spoons are silver and appear to be made of metal, with a classic design that is commonly used for serving desserts. The table surface is",
+    "ground_truth": "A beautiful dessert waiting to be shared by two people"
+  },
+  {
+    "image_id": 46378,
+    "caption": "The image depicts a close-up of a cat interacting with a dead bird. The cat, which appears to be a domesticated feline, has a mix of white and gray fur. Its eyes are closed, and it is focused on the bird, which is lying on a woven mat or rug. The bird's head is positioned close to the cat's mouth, and the cat's teeth are visible as it appears to be biting or gnawing on the bird's neck. The bird's body is partially covered by the cat's fur, and its feathers are spread out, indicating that it has been recently killed. The scene is set on a concrete surface, and the overall atmosphere suggests a moment of predation or a playful interaction between the cat",
+    "ground_truth": "A cat eating a bird it has caught."
+  },
+  {
+    "image_id": 93437,
+    "caption": "The image depicts an older man standing in a kitchen. He is wearing a black beanie hat, glasses, and a blue jacket. His facial expression appears to be one of surprise or excitement, as he is pointing towards the camera with his right hand. The kitchen has a warm and cozy atmosphere, with wooden cabinets and a wooden countertop. There are various items on the countertop, including a bowl, a bottle, and some papers or books. In the background, there is a window with curtains, and a chair is visible near the window. The overall scene suggests a casual and comfortable home environment.",
+    "ground_truth": "A shot of an elderly man inside a kitchen."
+  },
+  {
+    "image_id": 172330,
+    "caption": "The image depicts a scene on a street where a cat is standing on the grass near the edge of a parking lot. The cat is positioned between two parked cars, one black and one gray. The black car is on the left side of the image, and the gray car is on the right side. The cat is wearing a blue collar, which is visible around its neck. The grass around the cat is green and appears to be well-maintained, indicating that it is likely a residential area. The parking lot is paved, and there is a yellow line painted on the ground, possibly indicating a parking space or a designated area for vehicles. The overall setting suggests a calm and ordinary day in a suburban or urban area.",
+    "ground_truth": "A cat in between two cars in a parking lot."
+  },
+  {
+    "image_id": 472678,
+    "caption": "The image depicts a well-organized office workspace. The primary focus is on a desk that has a computer setup. There are two computer monitors, both displaying images of people. The monitors are placed side by side, with one on the left and the other on the right. \n\nIn front of the monitors, there is a keyboard and a mouse, indicating that this is a typical workspace setup. To the left of the monitors, there is a water bottle, which is likely used for hydration during work hours. \n\nThe desk is cluttered with various items, including a few books, a notebook, and a few other small objects. There are also some papers scattered around, suggesting that this is a busy and active workspace. \n\nAbove the desk,",
+    "ground_truth": "An office cubicle with multiple computers in it"
+  },
+  {
+    "image_id": 314251,
+    "caption": "The image depicts a busy street scene in what appears to be a park or a public area with tall trees lining both sides of the road. The street is wide and appears to be a main thoroughfare, with several lanes of traffic. The road is flanked by a sidewalk on the right side, which is also lined with trees and has a few pedestrians walking along it.\n\nThere are several people riding motorcycles, which are the primary mode of transportation in this scene. The motorcycles are of different colors, including yellow, blue, and white. The riders are wearing helmets, indicating a concern for safety. The street is well-lit, with streetlights and signs visible along the road.\n\nOn the right side of the street, there is a blue sign",
+    "ground_truth": "A parade of motorcycles is going through a group of tall trees."
+  },
+  {
+    "image_id": 223747,
+    "caption": "The image depicts a person lying down, seemingly asleep, with their head resting on a pillow. The person is wearing a dark-colored shirt and appears to be in a relaxed state, possibly asleep. The background includes a wall with a reddish hue, suggesting a warm, possibly indoor setting. There is also a piece of clothing, possibly a pair of jeans, hanging or draped over the person's body. The overall scene conveys a sense of tranquility and rest.",
+    "ground_truth": "a man sleeping with his cat next to him"
+  },
+  {
+    "image_id": 109976,
+    "caption": "The image depicts a small, well-organized kitchen. The primary focus is on a white stove with four burners, positioned centrally in the image. The stove is accompanied by a white oven below it, which is also white and has a built-in microwave above it. The oven has a glass door, and the microwave is mounted above it, providing a clear view of the cooking area.\n\nThe countertop is made of granite, which is a light brown color with a speckled pattern. It is clean and appears to be well-maintained. The countertop is also home to various kitchen items, including a white coffee maker, a white toaster, and a white blender. These items are neatly arranged, indicating a well-organized kitchen space",
+    "ground_truth": "An all white kitchen with an electric stovetop. "
+  },
+  {
+    "image_id": 12667,
+    "caption": "The image depicts a scene on a desk. The main object in the foreground is a black telephone with a small screen and a keypad. The phone is placed on a white desk surface. Attached to the phone is a long, coiled black telephone cord, which is partially visible and appears to be connected to the phone.\n\nIn the background, there is a yellow banana placed on the desk. The banana is positioned near the top of the image, slightly to the right of the phone. The banana is ripe and has a yellow color, indicating it is ready to eat.\n\nAdditionally, there is a piece of paper with handwritten notes on the desk. The paper is placed on the right side of the image, and it appears to be a list or a",
+    "ground_truth": "The telephone has a banana where the receiver should be."
+  },
+  {
+    "image_id": 482917,
+    "caption": "The image depicts a cozy indoor setting where a person is relaxing on a red couch. The person is wearing light-colored jeans and is lying down with their feet propped up on the couch. The person's feet are visible, and they appear to be resting comfortably. \n\nIn the background, there is a television set mounted on a wooden entertainment center. The television screen displays a scene from a movie or show, showing a room with a couch and chairs. The entertainment center also includes a stereo system, which is placed on a wooden shelf. \n\nA small dog is sitting on the floor in front of the person, looking towards the television. The dog appears to be relaxed and comfortable, enjoying the company of its owner. The overall atmosphere of the image",
+    "ground_truth": "A dog sitting between its masters feet on a footstool watching tv\n"
+  },
+  {
+    "image_id": 534605,
+    "caption": "The image depicts a group of people gathered around a collection of motorcycles parked in a parking lot. The scene appears to be outdoors, likely on a sunny day, given the clear sky and shadows cast by the motorcycles. \n\nThere are at least four motorcycles visible in the image. The motorcycles are parked in a row, with some of them facing the camera and others facing away. The motorcycles vary in color and model, but they all appear to be of the cruiser or touring type, which is commonly associated with long-distance travel and off-road adventures.\n\nIn the background, there is a white fence that separates the parking lot from a grassy area. Beyond the fence, there is a building with a large window and a flagpole, suggesting that the location",
+    "ground_truth": "Man in motorcycle leathers standing in front of a group of bikes"
+  },
+  {
+    "image_id": 289393,
+    "caption": "The image depicts a collection of toy animals placed on a flat surface, likely a table or desk. The scene includes several toy animals, each with distinct features and poses.\n\n1. **Giraffe**: The giraffe is positioned in the background, leaning slightly to the left. It has a long neck and a distinctive spotted pattern on its body. The giraffe is depicted in a naturalistic style, with its long neck and legs clearly visible.\n\n2. **Cow**: In the foreground, there is a toy cow. It has a brown and white coloration, with a prominent white face and a brown body. The cow is standing upright, facing the viewer.\n\n3. **Deer**: To the right of the cow, there is a",
+    "ground_truth": "Set of toy animals sitting in front of a red wooden wagon."
+  },
+  {
+    "image_id": 561256,
+    "caption": "The image depicts a woman taking a selfie in a bathroom mirror. She is wearing a red cardigan over a floral dress with a pattern of pink and white birds. The woman is also wearing a black beret and has a ring on her left hand. She is holding a black camera in her right hand, which she is using to capture the selfie. The bathroom has a vintage or retro design, with green and white tile patterns on the walls and a white sink visible in the background. The ceiling has several light fixtures, and the overall atmosphere of the bathroom is warm and inviting.",
+    "ground_truth": "A woman wearing a hat & pink top takes a selfie in front of a bathroom mirror."
+  },
+  {
+    "image_id": 338325,
+    "caption": "The image depicts a commercial airplane in flight against a clear sky. The aircraft is painted in a livery that includes the colors red, white, and blue, which are the colors of the American flag. The airplane is a narrow-body jet, characterized by its elongated fuselage and two engines mounted under the wings. The wings are swept back, and the tail fin is visible at the rear of the aircraft. The airplane appears to be in mid-flight, with its wings spread out and its nose pointing slightly upward. The sky in the background is clear, with no visible clouds, suggesting good weather conditions.",
+    "ground_truth": "A striped plane flying up into the sky as the sun shines behind it."
+  },
+  {
+    "image_id": 65485,
+    "caption": "The image depicts a red and gray four-door SUV parked on a grassy area. The vehicle is a \"Turbo Diesel\" model, as indicated by the text on the side of the car. The SUV has a distinctive design with a prominent front grille and a rear bumper. The windows of the SUV are tinted, and there is a dog sitting in the passenger seat, looking out the window. The dog appears to be a medium-sized breed, possibly a mix, and is wearing a collar. The background shows a clear sky and some trees, suggesting a rural or semi-rural setting. The overall scene conveys a sense of leisure and relaxation, with the dog enjoying the view from the car.",
+    "ground_truth": "A dog driving an SUV in an open grass covered field."
+  },
+  {
+    "image_id": 226662,
+    "caption": "The image depicts a black and white photograph of a custom motorcycle parked on a street. The motorcycle is a high-performance chopper style, characterized by its large, low-slung frame and large, low-slung seat. The engine is prominently displayed, with a large, shiny engine block and a large, round, chrome exhaust pipe extending from the rear of the engine. The motorcycle has a large, black, round rear tire, which is typical of chopper designs for added stability and style.\n\nIn the background, there is another motorcycle partially visible, suggesting that this scene might be a gathering or event where multiple custom motorcycles are displayed. The background motorcycle is also black and white, and it appears to be a standard chopper style with a smaller engine",
+    "ground_truth": "A customized motorcycle with more in the background."
+  },
+  {
+    "image_id": 11511,
+    "caption": "The image depicts a statue of two people sitting on a stone bench. The statue is made of a metallic material, possibly bronze, and is positioned in an outdoor setting. The two figures are depicted in a relaxed, intimate pose, with one person sitting on the left and the other on the right. They are facing each other, suggesting a conversation or interaction.\n\nThe statue is placed on a stone bench, which is situated on a paved area. The ground is made up of bricks, and there are a few people standing in the background. One person is wearing a green jacket, and another is wearing a yellow jacket. There is also a person in a black jacket standing further back. \n\nIn front of the statue, there is a handbag placed",
+    "ground_truth": "A sculpture of two women stting on a bench with their purses on the ground while people standing in a line behind them. "
+  },
+  {
+    "image_id": 221754,
+    "caption": "The image depicts a city street scene on a rainy day. The street is wet, indicating recent rain, and there are no visible pedestrians or vehicles on the road. The buildings on either side of the street are multi-story, with a mix of commercial and residential uses. The buildings are primarily white and gray, with some featuring colorful signage and advertisements.\n\nIn the foreground, there is a traffic light with a red light illuminated, indicating that vehicles must stop. The traffic light is mounted on a pole and is positioned near the intersection of the street. There are also several street signs and traffic signs visible, including a pedestrian crossing sign and a one-way sign.\n\nThe street itself is wide and appears to be a main thoroughfare, with clear lane markings and",
+    "ground_truth": "There is very little traffic at this city intersection."
+  },
+  {
+    "image_id": 249025,
+    "caption": "The image depicts a single rose in a clear glass vase placed on a table. The rose is positioned in the center of the image, with its petals spread out, revealing a vibrant yellow and orange color. The rose appears to be fresh and well-maintained, with a slight reflection of light on its petals, indicating it is placed in a well-lit environment. The vase is transparent, allowing the water and the rose stem to be visible. The background consists of a plain, light-colored wall, which contrasts with the vibrant colors of the rose and the vase. The table on which the vase is placed has a striped pattern, adding a touch of elegance to the overall composition.",
+    "ground_truth": "An orange reddish rose in a vase filled with water on top of a table."
+  },
+  {
+    "image_id": 255965,
+    "caption": "The image features a cat sitting on a concrete surface, likely a porch or a similar outdoor area. The cat has a mix of brown and white fur, with darker stripes and spots. Its ears are perked up, and it has a curious expression on its face. The cat's eyes are a striking green color, and it appears to be looking slightly to the side, possibly at something of interest outside of the frame.\n\nIn the background, there is a brick wall, which suggests that the setting might be a residential or urban area with a brick structure. The overall scene is calm and serene, with the cat being the main focus of the image.",
+    "ground_truth": "A cat pausing as it's picture is taken."
+  },
+  {
+    "image_id": 51598,
+    "caption": "The image depicts a small, somewhat neglected bathroom. The walls are painted a light beige color, and the ceiling is painted a similar shade. The bathroom appears to be in a state of disrepair, with visible signs of wear and tear. \n\nOn the left side of the image, there is a white sink mounted on the wall. The sink is clean, but the surrounding area around it shows signs of neglect, with some dirt and grime visible. Above the sink, there is a mirror mounted on the wall, reflecting part of the bathroom. \n\nTo the right of the sink, there is a small shelf mounted on the wall. On this shelf, there are two items: a blue bottle and a white bottle. The blue bottle appears to",
+    "ground_truth": "A black trash bag in a restroom next to a sink."
+  },
+  {
+    "image_id": 445846,
+    "caption": "The image depicts a small, well-lit kitchen with a modern design. The kitchen features a wooden countertop with a white sink and a stainless steel faucet. Above the sink, there is a window with white frames, allowing natural light to enter the room. The window has a white curtain that is partially drawn.\n\nTo the left of the window, there is a white stove with a white oven below it. The stove has a silver handle and a white control panel. The kitchen also includes a refrigerator on the right side of the image, which is white and has a stainless steel handle. The refrigerator is positioned against the wall and has a small display on its door.\n\nThe walls of the kitchen are painted white, and the floor is also white,",
+    "ground_truth": "A clean kitchen with the windows white and open."
+  },
+  {
+    "image_id": 192871,
+    "caption": "The image depicts a clear glass bowl filled with a variety of fruits. The bowl is placed on a surface, likely a table or countertop, and it contains a mix of oranges and what appears to be kiwi fruit. The oranges are bright orange in color, with some having a slightly yellowish hue, indicating they might be ripe. The kiwi fruit is green with a slightly brownish spot on one side, suggesting it is fresh and ready to eat. The bowl itself is transparent, allowing the colors of the fruits to be clearly visible.\n\nIn the background, there is a blurred image of a person, but their features are not discernible. The setting appears to be indoors, possibly in a kitchen or dining area, given the presence of",
+    "ground_truth": "A glass bowl filled with oranges on a table."
+  },
+  {
+    "image_id": 365642,
+    "caption": "The image is a black-and-white photograph depicting a woman sitting on a toilet on a city sidewalk. The woman is wearing a dark coat, a scarf, and a belt. She has dark hair and is seated with her legs crossed. The toilet is placed on the sidewalk, and the background shows a street with parked cars and buildings. The lighting suggests it is nighttime, and the scene appears to be in an urban setting. The overall atmosphere of the image is somewhat surreal and whimsical.",
+    "ground_truth": "A young attractive woman sitting on a toilette on the side of a street."
+  },
+  {
+    "image_id": 393569,
+    "caption": "The image depicts a small, compact room with a bunk bed and a bathroom. The bunk bed is made up of two wooden slats, with a mattress placed on top. The room appears to be a bedroom or a dormitory, given the bunk beds and the presence of a laptop on the bed.\n\nIn the foreground, there is a person sitting on the bed, seemingly engaged with a laptop computer. The person has long, dark hair and is wearing a dark-colored shirt. The laptop is open, and the person appears to be working or studying on it.\n\nTo the left of the bunk bed, there is a white toilet with a closed lid. Next to the toilet, there is a sink with a white sink basin and a silver faucet.",
+    "ground_truth": "A young woman using a laptop computer while sitting on a bunk bed."
+  },
+  {
+    "image_id": 116479,
+    "caption": "The image depicts a bedroom scene with a focus on a bed that is covered with a white mosquito netting. The bed is positioned against a wooden headboard and is adorned with a green bedspread. The headboard is made of wood and has a simple, elegant design. The bed is placed against a wall that has a green color, and there is a mirror above the bed, reflecting part of the room.\n\nTo the left of the bed, there is a couch with a light-colored fabric, possibly beige or off-white. The couch is positioned against the wall and appears to be a comfortable seating area. The room has a wooden ceiling with a wooden beam running across it, adding to the rustic and cozy atmosphere of the space.\n\nA ceiling fan",
+    "ground_truth": "An old victorian style bed frame in a bedroom."
+  },
+  {
+    "image_id": 63740,
+    "caption": "The image depicts a workspace in an office setting. The main focus is on a desk with various items on it. \n\n1. **Monitors**: There are two computer monitors on the desk. The left monitor is a standard CRT monitor, while the right monitor is a laptop. Both monitors are turned on and displaying a webpage. The webpage on the left monitor shows a photo of a room with a desk, chairs, and a computer monitor. The webpage on the right monitor shows a webpage with a list of posts and comments.\n\n2. **Keyboard and Mouse**: A black computer keyboard is placed in front of the laptop. A black computer mouse is also visible on the right side of the desk.\n\n3. **Desk Accessories**: On the desk,",
+    "ground_truth": "Two computers sitting on top of a desk."
+  },
+  {
+    "image_id": 570736,
+    "caption": "The image depicts a small, well-organized bathroom. The primary elements in the bathroom include:\n\n1. **Bathtub**: The bathtub is white and appears to be made of porcelain or ceramic. It is positioned against the wall, with a silver faucet and a shower head mounted on a metal rod above it. The bathtub is located on the left side of the image.\n\n2. **Toilet**: The toilet is white and has a closed lid. It is positioned next to the bathtub, with a silver handle on the left side of the toilet. The toilet is located on the right side of the image.\n\n3. **Sink**: There is a black countertop sink with a silver faucet. The sink is mounted on the right side of the bathroom",
+    "ground_truth": "A view of a bathroom that is clean."
+  },
+  {
+    "image_id": 492937,
+    "caption": "The image depicts a close-up view of a bicycle's front fork and handlebars. The bicycle appears to be a road bike, characterized by its slender frame and aerodynamic design. The handlebars are equipped with a black, ergonomic grip, and the fork is black with a silver or chrome finish, which is typical for road bikes to provide a smooth ride and reduce wind resistance.\n\nThe bicycle's seat is not visible in this image, but it is likely to be a standard road bike seat, which is typically made of leather or a similar material. The seat post is also black and appears to be made of a lightweight, durable material, likely aluminum or carbon fiber, which is common in road bikes for its strength and weight.\n\nIn the background,",
+    "ground_truth": "A close up of a bike brake on a bicycle."
+  },
+  {
+    "image_id": 117425,
+    "caption": "The image depicts a young child, likely a toddler, standing at a wooden table. The child is wearing a light brown hoodie with a small, colorful design on the front. The child is holding a fork and appears to be looking at a chocolate cupcake with a single lit candle on top. The cupcake is placed on a white plate, which is placed on the table. \n\nIn the background, there is a person partially visible, wearing a light-colored shirt. The setting appears to be a cozy indoor environment, possibly a living room or a family room, with wooden flooring and a wooden table. The overall atmosphere suggests a special occasion, such as a birthday or a celebration, given the presence of the cupcake and the lit candle.",
+    "ground_truth": "A toddler celebrates his birthday with a cupcake."
+  },
+  {
+    "image_id": 159977,
+    "caption": "The image depicts a serene natural landscape featuring a giraffe and a zebra in close proximity to each other. The giraffe, with its long neck and distinctive spotted coat, stands tall and appears to be observing its surroundings. The zebra, characterized by its distinctive black and white stripes, is positioned slightly behind and to the left of the giraffe, facing away from the camera. \n\nThe background of the image showcases a vast grassy plain with patches of green vegetation. In the distance, there is a body of water, likely a lake or a river, which adds to the natural beauty of the scene. The water body is calm, reflecting the surrounding landscape and adding a sense of tranquility to the image. \n\nThe overall composition of the",
+    "ground_truth": "A giraffe and a zebra checking each other out."
+  },
+  {
+    "image_id": 232538,
+    "caption": "The image depicts a train station with a modern, colorful train parked at the platform. The train is predominantly blue with a yellow front and red doors, featuring a distinctive wave-like design on its side. The train has the number \"105 121\" displayed on its front. The station platform is made of concrete and has a clean, well-maintained appearance.\n\nIn the background, there is a tall, cylindrical industrial chimney made of brick, which is part of an old building or factory structure. The sky above is mostly clear with a few scattered clouds, indicating a sunny day. The station has a few benches and a small shelter for passengers, which are painted in a contrasting color, likely red and blue, to match the",
+    "ground_truth": "A yellow and blue train is next to an overhang."
+  },
+  {
+    "image_id": 177934,
+    "caption": "The image depicts a street scene with several people and vehicles. In the foreground, there is a red motorcycle parked on the street, which appears to be undergoing a car wash. The motorcycle is covered with a green hose, indicating that it is being cleaned. \n\nSeveral people are present in the scene, some of whom are standing near the motorcycle, while others are walking or standing further away. There are at least five people visible in the image, including a woman in a white top and denim shorts who is standing near the motorcycle. \n\nIn the background, there are several cars parked along the street, including a white car with a Canadian flag attached to it. Additionally, there is a truck parked on the side of the street, and a building with",
+    "ground_truth": "A group of women operating a car wash."
+  },
+  {
+    "image_id": 96549,
+    "caption": "The image depicts a large commercial airplane, specifically an EgyptAir aircraft, in the process of landing. The airplane is captured in mid-flight, with its landing gear extended and the aircraft's nose pointing slightly downward. The aircraft is predominantly white with blue and green accents, and it features the EgyptAir logo prominently on its body. The tail of the plane is also blue with a white and green design.\n\nThe background shows a runway with several runway lights and a control tower visible in the distance. The sky is overcast, suggesting that the photo was taken during the evening or early morning hours. The lighting conditions create a somewhat dramatic effect, with the airplane's lights reflecting off the runway and the surrounding area.\n\nThe EgyptAir logo is visible on the side",
+    "ground_truth": "An airplane on the runway either just landed or ready to take off."
+  },
+  {
+    "image_id": 469192,
+    "caption": "The image depicts a clear, sunny day with a blue sky and a few scattered clouds. In the foreground, there is a white pickup truck parked on a dry, grassy field. The truck is facing away from the camera, and its side is visible. The truck appears to be a Toyota, as indicated by the logo on the side door.\n\nAbove the truck, there are several colorful kites flying in the sky. The kites vary in shape and size, with some resembling animals and others having abstract designs. The kites are scattered across the sky, with some flying higher and others closer to the ground. The kites are of different colors, including red, yellow, blue, and green, adding a vibrant touch to the scene.",
+    "ground_truth": "A car is parked on dry grass with kites overhead."
+  },
+  {
+    "image_id": 44652,
+    "caption": "The image depicts a single-engine airplane in flight against a backdrop of a cloudy sky. The airplane is captured in a dynamic pose, likely during an aerobatic maneuver, as evidenced by the smoke trails trailing behind it. The aircraft is predominantly white with some dark accents, and it has a sleek, aerodynamic design typical of high-performance aircraft used for aerial stunts or training. The propeller is visible, and the plane is angled slightly, suggesting it is in the process of executing a turn or maneuver. The clouds in the background add a sense of depth and context to the scene, indicating that the airplane is flying at a relatively high altitude. The overall composition of the image conveys a sense of motion and skill, highlighting the airplane's capabilities",
+    "ground_truth": "A flying plane with smoke trailing behind it."
+  },
+  {
+    "image_id": 210502,
+    "caption": "The image depicts a section of a train, specifically focusing on a door and a portion of the train body. The train is primarily silver with red and white stripes running along the door and the side of the train. The door has a rectangular shape with a window in the center, which appears to be a small, round window. The door has a black and white striped pattern, with the stripes running horizontally across the door. The door is closed, and there is a small, rectangular window on the side of the door, which is likely a vent or a small window for ventilation.\n\nThe train is on a set of tracks, and the background shows a clear sky, indicating that the photo was taken during the day. The train appears to be stationary",
+    "ground_truth": "Part of train car with a door to the rear connected to the car behind it"
+  },
+  {
+    "image_id": 298396,
+    "caption": "The image depicts a well-organized kitchen with a vintage aesthetic. The kitchen features light blue cabinets and a wooden countertop. The cabinets are arranged in a U-shape, with the sink and dishwasher on the left side and the stove and oven on the right side. \n\nThe countertop is cluttered with various kitchen items, including a mixer, several bowls, and a few cups. There is also a hanging rack with various utensils and kitchen tools. The stove is equipped with a range hood above it, and the oven is visible on the right side of the countertop.\n\nA dining table is situated in the center of the room, covered with a yellow tablecloth. The table is set with four place settings, each featuring a red plate",
+    "ground_truth": "Kitchen area with counter top space and dining room table. "
+  },
+  {
+    "image_id": 187513,
+    "caption": "The image depicts a small, well-lit bathroom with a modern design. The walls are painted a vibrant green, which adds a touch of color to the space. The ceiling features a skylight, allowing natural light to flood the room, and there is a small vent above the shower area.\n\nThe bathroom features a white sink with a silver faucet, mounted on a white countertop. The sink is accompanied by a wooden cabinet with a drawer below it. To the right of the sink, there is a white toilet with a closed lid. The toilet is positioned next to a white shower stall with a glass door, which is partially open. The shower stall has a metallic frame and a white shower head mounted on the wall.\n\nThe floor of the",
+    "ground_truth": "A bathroom with a sliding shower door next to a toilet."
+  },
+  {
+    "image_id": 552883,
+    "caption": "The image depicts a small, well-lit kitchen with a light green wall color. The kitchen features a wooden countertop with a sink and a faucet. Above the sink, there are two windows with white curtains that are partially drawn. The curtains are white and appear to be sheer, allowing some light to filter into the room. \n\nOn the countertop, there is a black washing machine, which is positioned to the left of the sink. The floor is covered with a dark-colored material, possibly tile or laminate, and the walls are painted a light green color. The overall design of the kitchen is simple and functional, with a focus on practicality and minimalism.",
+    "ground_truth": "A view of a kitchen with cabinets, a sink and a clothes washer."
+  },
+  {
+    "image_id": 228214,
+    "caption": "The image depicts a man dressed in a military uniform, specifically a Marine Corps uniform. He is wearing a white hat with a gold emblem on the front, a black coat with red piping, and a pair of black sunglasses. The uniform is adorned with various medals and insignia, including a large eagle, globe, and anchor, which is a symbol of the United States Marine Corps. \n\nThe man is holding a smartphone in his right hand, seemingly engaged in a conversation or texting. In his left hand, he is holding a water bottle. The background shows a blurred view of a crowd, suggesting that the photo was taken at an outdoor event or gathering. The overall scene conveys a sense of military pride and professionalism.",
+    "ground_truth": "A Marine that is looking at his cell phone."
+  },
+  {
+    "image_id": 453634,
+    "caption": "The image depicts a small, compact bathroom with a focus on a toilet and a sink. Here is a detailed description:\n\n1. **Toilet**: The toilet is white and appears to be made of ceramic or porcelain. It has a standard design with a closed lid and a cistern above it. The cistern is mounted on the wall and has a flush handle on the right side. The toilet is positioned against the wall, with the seat down.\n\n2. **Sink**: There is a white sink located to the right of the toilet. The sink has a modern design with a single faucet and a mirror above it. The faucet is silver and appears to be made of metal. The sink is placed on a countertop that is made",
+    "ground_truth": "A bathroom with a toilette with it's seat down."
+  },
+  {
+    "image_id": 201775,
+    "caption": "The image depicts a public restroom with two urinals mounted on the wall. The urinals are white and appear to be made of porcelain. Each urinal is equipped with a metal handle for flushing, and there are two handles visible in the image. \n\nThe walls are covered with square tiles in a beige and brown color scheme, creating a tiled backsplash behind the urinals. The tiles are arranged in a pattern that includes both solid and diamond shapes, contributing to the overall aesthetic of the restroom. \n\nIn the foreground, there is a white sink mounted on the wall, which is positioned between the two urinals. The sink has a metallic faucet and a silver handle, and it is located on the left side of the image. The sink appears",
+    "ground_truth": "A bathroom with two urinals and a sink."
+  },
+  {
+    "image_id": 391375,
+    "caption": "The image depicts a person sitting on a wooden bench in front of a stone archway. The bench is made of wood and appears to be weathered, with visible signs of age and wear. The person is dressed in a dark-colored coat and black pants, paired with white sneakers. They are seated with their legs crossed, and their hands are resting on the bench. The background features a stone wall with an arched opening, adding a sense of depth and historical ambiance to the scene. The overall atmosphere of the image is moody and somewhat melancholic, with the stone archway and the person's posture suggesting a sense of contemplation or introspection.",
+    "ground_truth": "A girl sitting on a bench in front of a stone wall."
+  },
+  {
+    "image_id": 557501,
+    "caption": "The image depicts a public restroom with a distinct and modern design. The walls are adorned with vertical stripes of alternating blue and white tiles. The floor is covered with a patterned tile design, which adds a touch of color and texture to the space.\n\nIn the foreground, there is a yellow countertop with a trash can placed on it. The trash can is gray and appears to be made of metal. Next to the trash can, there is a small, rectangular mirror mounted on the wall. Above the trash can, there is a dispenser for hand soap, which is black and rectangular in shape.\n\nTo the right of the trash can, there are two white sinks mounted on the wall. Each sink has a faucet and is equipped with a soap dispenser",
+    "ground_truth": "A bathroom is very colorful with blue yellow and red."
+  },
+  {
+    "image_id": 435880,
+    "caption": "The image depicts a small, cozy kitchen with a vibrant red wall. The kitchen features a white refrigerator freezer unit on the right side, which is placed against the wall. Above the refrigerator, there is a black cabinet with various items on it, including a bottle of wine and some papers or notes. \n\nThe kitchen also has a black countertop with a few items on it, including a bowl and a cup. There is a white microwave oven mounted on the wall above the refrigerator. The floor is tiled, and there is a rug placed on the floor in front of the refrigerator. \n\nThe walls are adorned with colorful decorations, including banners and flags hanging from the ceiling. Additionally, there is a small table with a lamp on it in the background",
+    "ground_truth": "A refrigerator next to a red wall in the kitchen. "
+  },
+  {
+    "image_id": 555050,
+    "caption": "The image depicts a street scene in an urban area, likely in a European city given the architecture and signage. The focal point of the image is a storefront with a sign that reads \"The Old Furniture Shop.\" The shop has a classic, vintage aesthetic with a yellow and blue facade, featuring large windows and a sign that includes the words \"Strip Pine\" and \"Open.\" The shop appears to be a second-hand furniture store, as indicated by the sign and the presence of various furniture items on display.\n\nIn the foreground, there is a silver car driving on the street, which is a typical sight in urban areas. The car is positioned on the left side of the image, and it appears to be in motion, heading towards the right side of",
+    "ground_truth": "A car driving in an intersection, past a furniture shop. "
+  },
+  {
+    "image_id": 466085,
+    "caption": "The image depicts a bathroom in the process of being renovated or remodeled. The room is partially exposed, revealing the underlying plumbing and construction work. Here are the details:\n\n1. **Wall and Ceiling**: The walls are covered with pinkish wallpaper, which appears to be partially peeled off or missing. The ceiling is visible and shows signs of damage or wear, with visible cracks and peeling paint.\n\n2. **Window**: There is a window with a wooden frame, which is partially open. The window is located on the left side of the image, and the frame is made of wood with a visible hinge.\n\n3. **Plumbing**: The bathroom has exposed plumbing pipes. There is a white pipe running vertically on the right side of the image",
+    "ground_truth": "A bathroom that has been gutted with the shower basin the only thing left."
+  },
+  {
+    "image_id": 442009,
+    "caption": "The image depicts a luxurious bathroom with a modern and elegant design. The focal point is a large, white clawfoot bathtub positioned against the wall. The bathtub is adorned with a white towel draped over the side, adding a touch of sophistication. To the right of the bathtub, there is a wooden vanity with a granite countertop, featuring several drawers and a mirror above it. The vanity is complemented by a white towel hanging on a rack.\n\nAbove the vanity, there is a framed picture or mirror, adding a touch of elegance to the space. The walls are painted in a warm brown color, which contrasts nicely with the white fixtures and towels. The windows in the room are large and allow plenty of natural light to flood the space, enhancing the",
+    "ground_truth": "a bathroom with a bath tub near windows"
+  },
+  {
+    "image_id": 127987,
+    "caption": "The image depicts a desk setup with a variety of items. On the left side of the desk, there is a bobblehead figurine of a baseball player, likely a pitcher, wearing a blue uniform with the word \"Mets\" on the back. The figurine is holding a baseball glove and appears to be posed as if it is about to throw the ball. \n\nIn the background, there are two computer monitors. The left monitor is turned on and displays a document with text and possibly some graphics or images. The right monitor is also turned on and shows a similar document, but with a different layout and possibly a different theme or content.\n\nIn front of the monitors, there is a black keyboard with a few keys visible. To the",
+    "ground_truth": "A baseball player bobble head next to two computer monitors on a desk."
+  },
+  {
+    "image_id": 368335,
+    "caption": "The image depicts a scene on a street where a horse is walking between two parked cars. The horse is positioned in the center of the image, facing away from the viewer, and appears to be moving towards the left side of the frame. The horse's body is mostly brown, with a darker mane and tail. The street is lined with white lines, indicating a parking area or a designated walking path for animals.\n\nIn the background, there are several cars parked along the street. The cars are of different colors, including a dark-colored SUV on the left side of the image, a maroon sedan on the right side, and a silver minivan in the middle. The sky is clear and blue, suggesting a sunny day. There are no other",
+    "ground_truth": "a brown horse is walking in between two cars"
+  },
+  {
+    "image_id": 423798,
+    "caption": "The image depicts a nighttime street scene with a focus on a street intersection. The sky is dark, indicating it is nighttime, and the streetlights are turned on, casting a yellowish glow over the scene. There are several streetlights visible, with one particularly prominent streetlight on the right side of the image, which is illuminated and creating a starburst effect due to the long exposure of the photograph.\n\nThe street is lined with trees on both sides, and the trees are illuminated by the streetlights, creating a warm, yellowish light. The street itself appears to be a two-way road, with a clear lane for vehicles on the right side and a separate lane for pedestrians on the left side. There are no visible vehicles or pedestrians in the",
+    "ground_truth": "A street at night is lit up by streetlights."
+  },
+  {
+    "image_id": 140420,
+    "caption": "The image depicts a serene forest scene with a dirt road winding through a lush, green forest. The road is bordered by dense foliage on both sides, with tall trees and dense underbrush creating a canopy of greenery. The dirt road appears to be a natural path, possibly used by hikers or cyclists, as it is well-trodden and has a slight incline.\n\nIn the foreground, there is a motorcycle parked on the road. The motorcycle is equipped with various camping gear, including a tent, a backpack, and other camping supplies. The motorcycle is parked in a way that it faces the camera, allowing a clear view of its details. The surrounding vegetation is dense, with tall trees and underbrush, creating a sense of tranquility",
+    "ground_truth": "A motorcycle is parked on a dirt road in a forest."
+  },
+  {
+    "image_id": 204186,
+    "caption": "The image depicts a thrilling scene of a quad bike, also known as a four-wheeler, performing a daring stunt on a grassy field. The quad bike is red and black, with large, rugged tires that are designed for off-road use. The rider, wearing a black jacket and a white helmet, is in the midst of a wheelie, which is a maneuver where the rider is standing on one of the rear wheels while the other three wheels are in the air.\n\nThe quad bike is in the process of flipping over, with the front wheel and the rear wheel of the bike being lifted off the ground. The rider's body is leaning forward, and the bike's front wheel is in the air, while the rear wheel is still",
+    "ground_truth": "Racers riding four wheelers while a crowd watches."
+  },
+  {
+    "image_id": 40471,
+    "caption": "The image depicts a well-lit, cozy kitchen with a vintage aesthetic. The kitchen features white cabinetry, which is both functional and visually appealing. The cabinets are adorned with various kitchen items, including a toaster oven, a coffee maker, and a few other small appliances. \n\nA prominent feature of the kitchen is the large window with white blinds, allowing natural light to flood the space. The window is flanked by white trim, adding to the room's classic look. Above the window, there is a ceiling fan with a decorative light fixture, which adds a touch of elegance to the kitchen.\n\nThe kitchen counter is equipped with a dishwasher, a sink, and various kitchen utensils and appliances. The counter is cluttered with various items, including",
+    "ground_truth": "An older picture of a large kitchen with white appliances."
+  },
+  {
+    "image_id": 10363,
+    "caption": "The image depicts a domestic scene in a garage or workshop area. The focal point is a black car with a cat standing on its hood. The cat has a striped coat with a mix of gray and white fur. It appears to be looking directly at the camera with a curious expression. \n\nIn the background, there are various items and objects that suggest a cluttered and lived-in environment. There is a bicycle leaning against a wall, indicating that the area might be used for various activities, such as bike maintenance or storage. Additionally, there are several boxes and containers on the shelves and surfaces, which could be used for storing tools, equipment, or other items. \n\nA lamp is visible on the left side of the image, providing light to the",
+    "ground_truth": "A gray cat standing on top of a black car."
+  },
+  {
+    "image_id": 173008,
+    "caption": "The image depicts a man standing in a kitchen, eating a banana. He is wearing a Hawaiian shirt with a floral pattern featuring palm trees and other tropical motifs. The man has a beard and is wearing glasses. The kitchen has wooden cabinets and a black countertop. On the countertop, there are several items including a basket of fruit, a microwave, a toaster, and a few plastic containers. The overall setting appears to be a cozy, homey kitchen.",
+    "ground_truth": "A man in a tropical print shirt with glasses and long hair is eating a banana."
+  },
+  {
+    "image_id": 452793,
+    "caption": "The image depicts a well-lit kitchen with a modern design. The kitchen features a stainless steel refrigerator on the right side, which is positioned against a wall. The refrigerator has a sleek, contemporary look with a black finish. \n\nThe kitchen counter is made of granite, which adds a touch of elegance and durability to the space. There is a sink with a stainless steel faucet, and the countertop is adorned with various items, including a green bag and a red container. \n\nThe kitchen is equipped with wooden cabinets, which provide a warm and inviting atmosphere. The cabinets are arranged in a U-shape, with the sink located in the center of the U. The floor is covered with light-colored tiles, which complement the overall color scheme of the",
+    "ground_truth": "A kitchen with a granite counter top and faucet."
+  },
+  {
+    "image_id": 456865,
+    "caption": "The image depicts a large commercial airplane on a runway at an airport. The aircraft is a wide-body jet, likely a passenger plane, with a white fuselage adorned with red and blue stripes. The tail of the plane features a logo that includes a red and blue circle with a stylized design inside it. The plane is positioned on the right side of the image, with its nose pointing towards the left.\n\nIn the background, there is a clear sky with scattered clouds, indicating a sunny day. The runway is visible in the foreground, and there are some airport infrastructure elements, such as runways and possibly other aircraft, in the distance. The overall scene suggests a typical day at an airport with a large passenger jet on the ground.",
+    "ground_truth": "An airplane just landed on the runway "
+  },
+  {
+    "image_id": 504711,
+    "caption": "The image depicts a slice of chocolate cake on a white plate. The cake appears to be a moist, dense chocolate layer cake, with a rich, dark brown color and a smooth, glossy chocolate frosting that covers the top and sides of the cake. The cake is positioned on a fork, which is resting on the plate, indicating that it is ready to be eaten. The fork has a metallic finish and is partially covered in chocolate frosting, suggesting that it has been used to eat the cake. The plate itself has a floral pattern with green and purple flowers, adding a touch of color to the otherwise monochromatic setting. The overall scene conveys a sense of indulgence and enjoyment, typical of a slice of chocolate cake.",
+    "ground_truth": "A fork rests on a plate next to a piece of cake."
+  },
+  {
+    "image_id": 288584,
+    "caption": "The image depicts a lively outdoor scene featuring a large, life-sized giraffe costume. The giraffe is positioned in the foreground, standing on a grassy area. The costume is detailed with a mix of brown and white patches, mimicking the pattern of a giraffe's skin. The giraffe appears to be interacting with a group of people, as indicated by the presence of several individuals in the background.\n\nIn the background, there are several people wearing straw hats, which suggests that the event might be taking place in a warm or sunny environment. Some of the individuals are standing and observing the giraffe, while others are engaged in conversation or walking around. The setting appears to be a park or a similar outdoor area, with greenery and trees",
+    "ground_truth": "A person dressed as a giraffe carrying a bullhorn."
+  },
+  {
+    "image_id": 551304,
+    "caption": "The image depicts a bathroom setting with a unique and ornate toilet. The toilet is white with intricate gold patterns and designs, giving it a luxurious and elegant appearance. The seat and lid of the toilet are raised, revealing a silver faucet and a small bowl or cup attached to the side. The bowl appears to be used for cleaning or rinsing, and it is positioned to the left of the toilet.\n\nTo the left of the toilet, there is a roll of toilet tissue mounted on the wall, and a metal trash can is located to the right of the toilet. The floor is made of dark, glossy material, possibly polished wood or a similar material, which reflects the light and adds to the overall luxurious feel of the bathroom. The walls are",
+    "ground_truth": "A white and gold fancy toilet and stainless trash can."
+  },
+  {
+    "image_id": 276284,
+    "caption": "The image depicts a nighttime scene in a parking lot. The main focus is a blue and black motorcycle parked in a designated parking space. The motorcycle is positioned on the right side of the image, facing towards the left. The motorcycle has a sporty design with a sleek body and a black seat. The wheels are large and appear to be designed for off-road use, suggesting it might be a dirt bike or a similar type of motorcycle.\n\nIn the background, there are several other vehicles, including a black car and a white truck, parked in the same lot. The parking lot is well-lit, with streetlights and other artificial lighting illuminating the area. The sky is dark, indicating that it is either early morning or late evening. The",
+    "ground_truth": "A motorcycle is parked in a parking lot."
+  },
+  {
+    "image_id": 103548,
+    "caption": "The image depicts a pastoral scene with a large herd of sheep being herded by a person. The landscape is characterized by a grassy field with patches of dry grass, indicating a dry season. The sky is clear, suggesting a sunny day. In the background, there are rolling hills and a mountain range, adding to the scenic beauty of the setting. The person in the image is wearing a dark-colored outfit, possibly a jacket or a long-sleeve shirt, and is walking alongside the sheep, guiding them across the field. The sheep are moving in a single file, following the person's lead. The overall atmosphere of the image is peaceful and serene, capturing the essence of rural life.",
+    "ground_truth": "A herd of animals traveling down a country road surrounded by a lush green landscape."
+  },
+  {
+    "image_id": 226408,
+    "caption": "The image is a black-and-white photograph depicting a young child lying on a bed. The child appears to be in a playful or energetic state, as they are holding a blanket or a piece of fabric with both hands. The child's face is visible, and they seem to be smiling or laughing, indicating a sense of joy or excitement.\n\nThe bed is covered with a large blanket, and there are several stuffed animals or toys scattered around, including a teddy bear and what appears to be a cat or a small animal. The child is lying on a pillow, which is also visible in the image. The background includes a portion of a wall and some furniture, suggesting that the bed is part of a bedroom setting.\n\nThe photograph has a blurred effect",
+    "ground_truth": "Child laying down with arms extended in the air."
+  },
+  {
+    "image_id": 558073,
+    "caption": "The image shows a cat sitting inside a bathtub. The cat has a tabby pattern with stripes of varying shades of gray, black, and white. Its eyes are wide open, and it appears to be looking directly at the camera. The cat's tail is curled up and resting on its back. The bathtub is white and appears to be made of porcelain or ceramic. The edge of the bathtub is visible, and there is a shower curtain with a floral pattern on the right side of the image. The overall scene suggests that the cat is inside the bathtub, possibly taking a bath or just resting.",
+    "ground_truth": "a cat sitting in a bathtub not looking amused"
+  },
+  {
+    "image_id": 102411,
+    "caption": "The image depicts a coastal scene with a couple of people riding a motorcycle on a road near the beach. The motorcycle is parked on the side of the road, and the riders are wearing helmets. The beach is visible in the background, with waves crashing onto the shore. There are several people in the background, some standing and others sitting on rocks or benches. \n\nThe road appears to be a parking area or a beachside parking lot, as there are cars parked along the side of the road. The weather seems to be clear, and the lighting suggests it is daytime. The overall atmosphere of the image is relaxed and leisurely, with people enjoying their time near the ocean.",
+    "ground_truth": "Two people riding a motorcycle to the beach."
+  },
+  {
+    "image_id": 48924,
+    "caption": "The image depicts a serene outdoor scene set in a forested area during what appears to be either sunrise or sunset, given the warm, golden light filtering through the trees. The focal point of the image is a green tent pitched in the middle of a grassy field. The tent is set up in a natural, open space, with the trees forming a natural backdrop. \n\nAdjacent to the tent, there is a black and white motorcycle parked on the grass. The motorcycle is equipped with various accessories, including a black saddlebag and a black storage box attached to the rear. The motorcycle's design suggests it is a dirt bike or a similar off-road vehicle, suitable for exploring natural landscapes.\n\nThe surrounding environment is lush and green, with tall trees and",
+    "ground_truth": "A dirt bike parked near a tent in the woods."
+  },
+  {
+    "image_id": 230008,
+    "caption": "The image depicts a police officer on a motorcycle, standing next to a parked car. The officer is wearing a dark blue uniform with a white helmet, and he appears to be in a stationary position, possibly waiting for someone or observing the surroundings. The motorcycle is a classic model with a black and white color scheme, featuring a large storage compartment on the back. The officer's boots are black, and he is holding a radio or communication device in his right hand. The car next to the motorcycle is a dark-colored minivan, and it has a visible Toyota logo on the front. The background includes some greenery and a chain-link fence, suggesting that the scene is set in a suburban or urban area. The overall setting appears to be calm and",
+    "ground_truth": "a traffic motorcycle cop waits to give a ticket"
+  },
+  {
+    "image_id": 181666,
+    "caption": "The image depicts a pastoral scene in a desert-like environment. In the foreground, there is a large group of goats and sheep, which appear to be being herded by a man. The man is wearing traditional clothing, including a turban, and is standing amidst the animals, guiding them with a stick. The goats and sheep are scattered across the ground, with some closer to the man and others further away.\n\nIn the background, there is a fence that separates the herd from the desert landscape. Beyond the fence, there are mountains in the distance, adding to the arid and remote setting. The sky is clear with a few scattered clouds, indicating a sunny day. The overall atmosphere of the image suggests a rural, possibly nomadic lifestyle,",
+    "ground_truth": "a flock of goats and some men watching them"
+  },
+  {
+    "image_id": 543047,
+    "caption": "The image depicts a well-furnished living room with a modern and contemporary design. The room is spacious and well-lit, featuring a combination of seating and dining areas.\n\nOn the left side of the room, there is a large, plush sofa with a maroon and green cushioned seat and backrest. The sofa is positioned against a wall with a wooden door and a window. Adjacent to the sofa, there is a small wooden table with a glass top, which appears to be a coffee table. The table has a few items on it, including a small book or magazine.\n\nIn the center of the room, there is a dining area with a rectangular dining table and four matching chairs. The chairs are upholstered in a light-colored fabric",
+    "ground_truth": "A scene of an apartment with a dining table and a couple of couches."
+  },
+  {
+    "image_id": 565391,
+    "caption": "The image depicts a black Jeep Wrangler parked outdoors. The vehicle is positioned in such a way that the front windshield is visible, and the cat is lying on the hood of the car. The cat appears to be resting or sleeping, with its body stretched out and its head resting on the hood. The Jeep has a beige roof, and the windshield wipers are visible on the front windshield. The background includes a metal fence and some greenery, suggesting that the scene is set in a park or a similar outdoor area. The Jeep's headlights are turned off, and the overall setting gives a sense of a relaxed, casual moment captured in time.",
+    "ground_truth": "A jeep with a dead bird on the windshield."
+  },
+  {
+    "image_id": 485802,
+    "caption": "The image depicts a single aircraft flying high in the sky, leaving a distinct contrail behind it. The contrail is a long, white trail of smoke or vapor that extends from the aircraft, indicating that it is in motion. The contrail is visible against a backdrop of a cloudy sky, which appears to be either early morning or late afternoon, given the soft lighting and the long shadows cast by the contrail. The aircraft is positioned centrally in the image, and its contrail is the most prominent feature, stretching across the width of the image. The overall scene conveys a sense of motion and the natural phenomenon of contrails.",
+    "ground_truth": "An airplane leaving a trail in the sky."
+  },
+  {
+    "image_id": 86220,
+    "caption": "The image depicts a street scene with several notable elements. In the foreground, there is a silver SUV parked on the side of the road. The SUV is positioned behind a metal barricade, which is likely set up for some form of event or construction. The barricade is made of metal and has yellow caution tape attached to it, indicating that the area is restricted.\n\nIn the background, there is a large, vintage-style trolley bus. The trolley bus is painted in a combination of blue and white colors and has a classic design, suggesting it might be a historical or restored tram. The bus is moving along a street, and its presence adds a sense of historical or nostalgic atmosphere to the scene.\n\nTo the right of the trolley bus",
+    "ground_truth": "A car and a public transit vehicle on a road."
+  },
+  {
+    "image_id": 412894,
+    "caption": "The image depicts a busy urban street scene in what appears to be a European city, likely London, given the presence of the \"Underground\" sign on the building. The street is lined with tall, white, ornate buildings, typical of Victorian architecture. The buildings have multiple stories and are adorned with intricate details and decorative elements.\n\nIn the foreground, there is a traffic light displaying a red light, indicating that vehicles should stop. The traffic light is mounted on a tall pole and is situated near the sidewalk. The street is bustling with people, some walking and others standing, engaged in various activities. The pedestrians are dressed in casual clothing, suggesting a typical day in the city.\n\nThere are several people carrying bags, and some are carrying backpacks",
+    "ground_truth": "Dozens of people walking around a metro area"
+  },
+  {
+    "image_id": 99054,
+    "caption": "The image depicts a busy airport scene with several airplanes and ground support vehicles. The central focus is on a large commercial airplane, which appears to be a passenger jet, with the word \"EgyptAir\" visible on its fuselage. The airplane is parked on a tarmac, and it is connected to a jet bridge, indicating that it is either preparing for departure or has just arrived.\n\nIn the foreground, there is a ground crew member wearing a high-visibility vest, likely a ground crew member or a maintenance worker, who is working on the airplane. The ground crew member is positioned near the front of the airplane, near the jet bridge, and appears to be performing some maintenance or inspection tasks.\n\nIn the background, there are other airplanes and airport",
+    "ground_truth": "some planes on an air port run way"
+  },
+  {
+    "image_id": 26564,
+    "caption": "The image depicts a well-organized workspace with a curved desk. On the desk, there is a Dell computer monitor displaying a document or spreadsheet with text and possibly some images or charts. Directly in front of the monitor, there is a Dell keyboard and mouse, indicating that the user might be working on a Windows operating system. To the right of the monitor, there is a Dell laptop with a closed screen, suggesting that it might be in use or not currently in use.\n\nIn front of the laptop, there is a Dell speaker, which is likely used for audio output. To the left of the laptop, there is a stack of books, indicating that the user might be a student or someone who reads frequently. The books are organized in a",
+    "ground_truth": "An office desk with a row of books and a desktop computer and laptop computer on the desk."
+  },
+  {
+    "image_id": 62025,
+    "caption": "The image depicts a small, compact bathroom. The primary focus is on a white sink with a single faucet, positioned under a rectangular mirror. The sink is mounted on a marble countertop that has a few small items on it, including two glasses and a small rectangular object that could be a soap or a small container. The countertop is adjacent to a white toilet with a closed lid.\n\nTo the right of the sink, there is a white bathtub with a shower head attached to the wall. The bathtub is partially visible, showing only the edge of the tub and the shower head. The walls of the bathroom are covered with white tiles, and the floor is also tiled, matching the white color scheme of the bathroom. There is a small trash can",
+    "ground_truth": "An image of a hotel bathroom that is ugly."
+  },
+  {
+    "image_id": 489091,
+    "caption": "The image depicts a small, well-lit bathroom. The walls are painted a light yellow color, and the floor appears to be made of tiles. The bathroom features a white vanity with a sink, which has a white ceramic bowl and a silver faucet. The vanity has several drawers with silver handles, and there is a white towel neatly folded on top of one of the drawers.\n\nAbove the vanity, there is a rectangular mirror with a silver frame. The mirror reflects a portion of the bathroom, including a shower area with a glass door. The shower area is partially visible, showing a shower head and a few tiles. On the left side of the vanity, there is a white toilet with a closed lid.\n\nOn the wall above the vanity, there",
+    "ground_truth": "A residential bathroom has a modern motel look with upgraded fixtures and accessories."
+  },
+  {
+    "image_id": 155154,
+    "caption": "The image depicts a compact, enclosed bathroom compartment, likely found in a vehicle or a small space. The compartment is white and appears to be made of metal or plastic, with a clean and organized design. \n\nThe primary feature of the compartment is a toilet, which is mounted on the wall. The toilet has a white seat and lid, and there are two rolls of toilet tissue on the left side of the toilet. The toilet is equipped with a cistern on the right side, which is also white and has a handle for flushing. \n\nAbove the toilet, there are several compartments with labels indicating different functions. These compartments include:\n1. \"WET TRASH\" - This compartment is likely for disposing of wet waste, such as food",
+    "ground_truth": "The bathroom is small and white and gray."
+  },
+  {
+    "image_id": 71711,
+    "caption": "The image depicts a large, open-air hangar filled with vintage military aircraft. The hangar is spacious and well-lit, with high ceilings supported by large, white beams. The aircraft on display are two World War II-era planes, likely B-17 Flying Fortresses, identifiable by their distinctive fuselage shape and propellers.\n\nThe hangar is equipped with various displays and informational elements. There are several banners hanging from the ceiling, each bearing the letters \"C\" and \"B\" along with numbers, likely indicating the aircraft's serial numbers. The aircraft are prominently displayed, with one on the left side of the image and the other on the right. The engines of the planes are visible, showcasing the aircraft's historical significance.\n\nIn",
+    "ground_truth": "A large airplane museum with old war planes."
+  },
+  {
+    "image_id": 152771,
+    "caption": "The image depicts a serene, tree-lined parking lot on a sunny day. The parking lot is filled with numerous wooden logs, which are likely used as parking space dividers. There is a single white bicycle parked in the center of the lot, slightly off-center to the right. The bicycle is positioned on a raised concrete platform, which is part of the parking lot's design to prevent vehicles from blocking the logs.\n\nIn the background, there are several cars parked along the edge of the lot, and a few people can be seen walking or standing near the cars. The trees in the background are lush and green, providing a natural and peaceful atmosphere to the scene. The overall setting appears to be a well-maintained public parking area, possibly in",
+    "ground_truth": "A bike in the middle of an empty parking lot next to trees"
+  },
+  {
+    "image_id": 437392,
+    "caption": "The image depicts a whimsical and creative arrangement of a toilet. The toilet is dressed up in a pink costume that resembles a character from a children's show or animated series. The costume includes a pink quilted cover with a hood, and it features a pair of large, white, round eyes that give it a playful and imaginative appearance. The toilet's seat is open, revealing the inside, which is lined with a white paper or cardboard material, giving it a somewhat rustic or homemade look.\n\nThe toilet is mounted on a metal hook, likely attached to a wall or a shelf, and is positioned against a white wall. The background includes a few other items, such as a white cloth or garment hanging on a rack, and some other indist",
+    "ground_truth": "A toilet that is decorated like a pink stuffed animal"
+  },
+  {
+    "image_id": 571804,
+    "caption": "The image depicts a display of various ceramic bathroom fixtures and accessories, likely on display in a museum or gallery setting. The fixtures are arranged on a white shelf or table, which is situated against a light-colored wall. The fixtures include:\n\n1. **Sink**: A rectangular sink with a white and floral pattern, featuring a dark brown or black trim. The sink has a decorative design with sunflowers and other floral motifs.\n\n2. **Bowl**: A white bowl with a similar floral pattern, matching the sink. It appears to be made of ceramic and has a similar design.\n\n3. **Bowl**: Another white bowl with a similar floral pattern, placed next to the sink. It is also made of ceramic and has a similar design.\n\n4",
+    "ground_truth": "Ten porcelain pieces with floral patterns painted on them."
+  },
+  {
+    "image_id": 78404,
+    "caption": "The image is a black-and-white photograph depicting three individuals sitting on a wooden bench in what appears to be a park or a public area. The bench is made of wood and metal, with a metal frame supporting the backrest and armrests. The individuals are seated closely together, with one person on the left, one in the middle, and one on the right. They are all facing away from the camera, and their backs are turned to the viewer.\n\nThe background shows a well-maintained hedge and some greenery, indicating that the location is likely a park or a garden. There is a metal fence visible in the background, suggesting that the area is enclosed. The lighting in the image suggests it is daytime, and the shadows indicate",
+    "ground_truth": "Three women sitting on a park bench next to each other."
+  },
+  {
+    "image_id": 308631,
+    "caption": "The image depicts a vintage motorcycle that appears to be an old-fashioned model, possibly from the mid-20th century. The motorcycle is positioned on a flat, elevated platform, likely made of metal or concrete, which is designed to display the motorcycle to the public. The motorcycle itself is covered in a layer of dirt and rust, indicating it has been exposed to the elements for a considerable amount of time. The body of the motorcycle is primarily white, with some parts showing signs of wear and tear, such as rust and discoloration.\n\nThe motorcycle has a classic design, with a large front fender and a prominent front wheel. The engine is exposed, showing signs of wear and tear, and the exhaust pipe is visible. The handlebars",
+    "ground_truth": "People stand around an antique motorcycle in a grassy area."
+  },
+  {
+    "image_id": 423971,
+    "caption": "The image depicts a modern, compact bathroom with a focus on a toilet. The toilet is white and appears to be a smart toilet, as indicated by the visible control panel on the side. The control panel is rectangular and has a digital display, likely showing the time or other relevant information. The toilet seat is raised, revealing the bowl inside.\n\nTo the left of the toilet, there is a roll of toilet tissue, which is cylindrical and appears to be made of a metallic or copper-colored material. Next to the tissue, there is a brown cylindrical object that could be a trash can or a holder for a trash bag. \n\nOn the right side of the toilet, there is a small, rectangular mirror with a metallic frame. The mirror has a",
+    "ground_truth": "A toilet with an illuminated seat in a restroom."
+  },
+  {
+    "image_id": 304560,
+    "caption": "The image depicts a black cat sitting on a grassy field. The cat is positioned in the foreground, occupying a significant portion of the frame. It appears to be in a relaxed and calm state, with its body oriented slightly to the left. The cat's fur is glossy and well-groomed, and it has a sleek, sleek appearance. The background consists of a mix of green and brown grass, indicating a natural outdoor setting. The lighting suggests it is daytime, with sunlight casting shadows on the ground. The overall scene conveys a sense of tranquility and natural beauty.",
+    "ground_truth": "A black ct with green eyes sitting in the sun."
+  },
+  {
+    "image_id": 221708,
+    "caption": "The image depicts a cozy, wooden-laden kitchen and dining area. The kitchen features a wooden countertop with a white refrigerator positioned against the wall. The refrigerator is white and has a simple design, with a small window above it, allowing some natural light to enter. The cabinets are wooden, matching the overall rustic and warm aesthetic of the room.\n\nIn the center of the room, there is a wooden dining table with four wooden chairs around it. The chairs have a traditional design with straight backs and wooden seats. The table is set with a few items, including a vase with flowers and a few other decorative elements. The floor is covered with brown tiles, which complement the wooden elements of the room.\n\nThe walls are made of wooden panels, adding",
+    "ground_truth": "Lights shine on a wooden dining room table."
+  },
+  {
+    "image_id": 26204,
+    "caption": "The image depicts a busy urban street scene with several vehicles and buildings. Here are the details:\n\n1. **Vehicles**:\n   - There are several cars and a bus on the street. The cars include a red car, a black car, and a white van.\n   - The bus is a city transit bus with a green and yellow color scheme, and it has the number \"1\" displayed on its front.\n\n2. **Buildings**:\n   - The street is lined with tall buildings, including a prominent building with a large sign that reads \"SPOKANE FALLS RIVER.\" This suggests that the location is in or near the city of Spokane, Washington.\n   - There are other buildings with large windows and balconies,",
+    "ground_truth": "A street filled with lots of traffic next to tall buildings."
+  },
+  {
+    "image_id": 85576,
+    "caption": "The image depicts a bathroom setting with a focus on a toilet and a roll of toilet tissue. The toilet is white and is positioned on the left side of the image. The toilet tissue is mounted on a metal bar that runs horizontally across the wall. The bar is attached to the wall and has a metallic finish. \n\nOn the wall above the toilet tissue, there is a roll of toilet tissue that appears to be partially used. The tissue is white and is placed on the bar, with some of the tissue hanging off the edge. The tissue appears to be slightly crumpled, indicating that it has been used recently.\n\nThe wall itself is painted in a light blue color and has a smooth, clean appearance. The floor is tiled with white tiles",
+    "ground_truth": "A commercial bathroom stall with empty toilet paper holders."
+  },
+  {
+    "image_id": 153217,
+    "caption": "The image depicts a black cat standing next to a motorcycle. The motorcycle is parked on a paved surface, likely a driveway or a sidewalk, in front of a brick building. The motorcycle has a classic design, with a large front wheel, a prominent headlight, and a chrome exhaust system. The motorcycle's seat is black, and it appears to be a sport or touring model, given its size and design. The cat is positioned in front of the motorcycle, looking directly at the camera with a curious expression. The background includes some greenery, including bushes and plants, and the overall scene suggests a casual, everyday setting.",
+    "ground_truth": "a black cat standing in front of a motorcycle"
+  },
+  {
+    "image_id": 270066,
+    "caption": "The image depicts a white motorcycle parked on a wet surface, possibly a parking lot or a street. The motorcycle is positioned in the foreground, with its front facing the viewer. The bike has a sleek, modern design with a black seat and handlebars. The motorcycle is equipped with a red storage box attached to the back, which is likely used for carrying luggage or personal items.\n\nIn the background, there is a large white van with a green and white color scheme. The van has several advertisements and logos on its side, including one that reads \"Celtic Rider\" and another that mentions \"Dublin.\" The van also has a green and white logo that appears to be related to a motorcycle or travel company. The van is parked on the",
+    "ground_truth": "A motorcycle is parked near a puddle and a van."
+  },
+  {
+    "image_id": 348708,
+    "caption": "The image depicts a wooden table with a white bowl containing a few small, brownish objects, possibly nuts or seeds, and a ripe banana. The bowl is placed on the table, and the banana is leaning against it. The table surface appears to be made of wood, with a natural grain pattern visible. The bowl is empty, and the contents are scattered around the bowl, suggesting that they were recently consumed. The banana is partially peeled, revealing its yellow flesh and brownish interior. The overall scene suggests a casual, everyday setting, possibly after a meal or snack.",
+    "ground_truth": "The banana is laying next to an almost empty bowl."
+  },
+  {
+    "image_id": 224051,
+    "caption": "The image depicts a scene on a sidewalk or pedestrian path along a road. The sidewalk is made of concrete and is bordered by a metal railing on the left side. There is a bicycle leaning against the railing, which is positioned on the right side of the image. The bicycle appears to be a standard road bike, with a red frame and black tires. The bike is secured to the railing with a chain and a lock, indicating it is parked temporarily.\n\nIn the background, there is a road with a few cars driving in the opposite direction. The cars are relatively small in the frame, suggesting that the camera is at a moderate distance from the road. The sky is clear, and the lighting indicates it is either early morning or late afternoon, as",
+    "ground_truth": "A bike is perched on a concrete girder on the road."
+  },
+  {
+    "image_id": 163746,
+    "caption": "The image depicts a beach scene with three girls standing in the shallow water. The girls are wearing white shirts and appear to be enjoying their time at the beach. The sky is clear with a few clouds, and there is a large airplane flying in the background, suggesting that the photo was taken during a sunny day. The beach is relatively calm, and the water is shallow, making it suitable for swimming and playing. In the background, there are some distant boats and a few people in the water, indicating that the beach is popular and possibly frequented by tourists or locals.",
+    "ground_truth": "A pretty young girl standing next to another pretty young girl on a beach."
+  }
+]

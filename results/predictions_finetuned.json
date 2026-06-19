@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 179765,
+    "caption": "A motorcycle parked in a grassy area next to a white building.",
+    "ground_truth": "A black Honda motorcycle parked in front of a garage."
+  },
+  {
+    "image_id": 190236,
+    "caption": "A cluttered office with a computer desk and a desk with a laptop on it.",
+    "ground_truth": "An office cubicle with four different types of computers."
+  },
+  {
+    "image_id": 331352,
+    "caption": "A toilet with a built in bidet in a small bathroom with yellow and white tile and a white toilet with a built in bidet next to it  in a small bathroom with yellow and white tile and a white toilet with a built in bidet next to it",
+    "ground_truth": "A small closed toilet in a cramped space."
+  },
+  {
+    "image_id": 517069,
+    "caption": "A woman sitting on a bench next to another woman at a bus stop.",
+    "ground_truth": "Two women waiting at a bench next to a street."
+  },
+  {
+    "image_id": 182417,
+    "caption": "A plate of food with a cake on top of it.",
+    "ground_truth": "A beautiful dessert waiting to be shared by two people"
+  },
+  {
+    "image_id": 46378,
+    "caption": "A cat is laying next to a dead bird on a rug.",
+    "ground_truth": "A cat eating a bird it has caught."
+  },
+  {
+    "image_id": 93437,
+    "caption": "A man wearing a hat and glasses in a kitchen.",
+    "ground_truth": "A shot of an elderly man inside a kitchen."
+  },
+  {
+    "image_id": 172330,
+    "caption": "A cat standing in front of a parked car next to a curb.",
+    "ground_truth": "A cat in between two cars in a parking lot."
+  },
+  {
+    "image_id": 472678,
+    "caption": "A computer desk with a monitor and a keyboard in a small office.",
+    "ground_truth": "An office cubicle with multiple computers in it"
+  },
+  {
+    "image_id": 314251,
+    "caption": "A group of people riding motorcycles down a tree lined street in a city.",
+    "ground_truth": "A parade of motorcycles is going through a group of tall trees."
+  },
+  {
+    "image_id": 223747,
+    "caption": "A man sleeping with his cat next to him.",
+    "ground_truth": "a man sleeping with his cat next to him"
+  },
+  {
+    "image_id": 109976,
+    "caption": "A kitchen with a granite counter top and a stove top oven next to a white wall.",
+    "ground_truth": "An all white kitchen with an electric stovetop. "
+  },
+  {
+    "image_id": 12667,
+    "caption": "A banana sitting on top of a desk next to a phone.",
+    "ground_truth": "The telephone has a banana where the receiver should be."
+  },
+  {
+    "image_id": 482917,
+    "caption": "A dog sitting in front of a tv in a living room.",
+    "ground_truth": "A dog sitting between its masters feet on a footstool watching tv\n"
+  },
+  {
+    "image_id": 534605,
+    "caption": "A motorcycle is parked near a fence by a building.",
+    "ground_truth": "Man in motorcycle leathers standing in front of a group of bikes"
+  },
+  {
+    "image_id": 289393,
+    "caption": "A giraffe and a giraffe in a living room next to a giraffe painting on the wall.",
+    "ground_truth": "Set of toy animals sitting in front of a red wooden wagon."
+  },
+  {
+    "image_id": 561256,
+    "caption": "A woman taking a picture of herself in a restroom mirror.",
+    "ground_truth": "A woman wearing a hat & pink top takes a selfie in front of a bathroom mirror."
+  },
+  {
+    "image_id": 338325,
+    "caption": "A commercial jet flying through a cloudy sky.",
+    "ground_truth": "A striped plane flying up into the sky as the sun shines behind it."
+  },
+  {
+    "image_id": 65485,
+    "caption": "A dog sitting in a car and looking out the window.",
+    "ground_truth": "A dog driving an SUV in an open grass covered field."
+  },
+  {
+    "image_id": 226662,
+    "caption": "A motorcycle parked near a car in a parking lot.",
+    "ground_truth": "A customized motorcycle with more in the background."
+  },
+  {
+    "image_id": 11511,
+    "caption": "A statue of a man and a woman sitting on a bench next to a trash bag.",
+    "ground_truth": "A sculpture of two women stting on a bench with their purses on the ground while people standing in a line behind them. "
+  },
+  {
+    "image_id": 221754,
+    "caption": "A city street with a traffic signal and a car driving in the rain.",
+    "ground_truth": "There is very little traffic at this city intersection."
+  },
+  {
+    "image_id": 249025,
+    "caption": "A vase with a rose in it on a table next to another vase with nothing in it.",
+    "ground_truth": "An orange reddish rose in a vase filled with water on top of a table."
+  },
+  {
+    "image_id": 255965,
+    "caption": "A cat sitting on a concrete slab next to a brick wall.",
+    "ground_truth": "A cat pausing as it's picture is taken."
+  },
+  {
+    "image_id": 51598,
+    "caption": "A bathroom sink with a mirror next to a door.",
+    "ground_truth": "A black trash bag in a restroom next to a sink."
+  },
+  {
+    "image_id": 445846,
+    "caption": "A kitchen with a stove top oven next to a sink in a small kitchen with a window and a door to a pantry.",
+    "ground_truth": "A clean kitchen with the windows white and open."
+  },
+  {
+    "image_id": 192871,
+    "caption": "A bowl of oranges and bananas on a counter top next to a person.",
+    "ground_truth": "A glass bowl filled with oranges on a table."
+  },
+  {
+    "image_id": 365642,
+    "caption": "A woman sitting on a toilet in a city street at night.",
+    "ground_truth": "A young attractive woman sitting on a toilette on the side of a street."
+  },
+  {
+    "image_id": 393569,
+    "caption": "A woman sitting on a bed in a small room next to a toilet with a sink in the background.",
+    "ground_truth": "A young woman using a laptop computer while sitting on a bunk bed."
+  },
+  {
+    "image_id": 116479,
+    "caption": "A bed frame with a canopy over the bed.",
+    "ground_truth": "An old victorian style bed frame in a bedroom."
+  },
+  {
+    "image_id": 63740,
+    "caption": "A computer desk with a laptop and a monitor next to a keyboard and a cup with a banana in it.",
+    "ground_truth": "Two computers sitting on top of a desk."
+  },
+  {
+    "image_id": 570736,
+    "caption": "A clean bathroom with a white toilet and a white tub next to a sink with a towel rack next to it.",
+    "ground_truth": "A view of a bathroom that is clean."
+  },
+  {
+    "image_id": 492937,
+    "caption": "A bike is parked near a subway train.",
+    "ground_truth": "A close up of a bike brake on a bicycle."
+  },
+  {
+    "image_id": 117425,
+    "caption": "A small child standing next to a cupcake with a lit candle on it.",
+    "ground_truth": "A toddler celebrates his birthday with a cupcake."
+  },
+  {
+    "image_id": 159977,
+    "caption": "A giraffe and a zebra standing in a grassy field next to a river.",
+    "ground_truth": "A giraffe and a zebra checking each other out."
+  },
+  {
+    "image_id": 232538,
+    "caption": "A train is next to a brick building near a parking lot.",
+    "ground_truth": "A yellow and blue train is next to an overhang."
+  },
+  {
+    "image_id": 177934,
+    "caption": "A motorcycle parked near a bucket of soap next to a parked car.",
+    "ground_truth": "A group of women operating a car wash."
+  },
+  {
+    "image_id": 96549,
+    "caption": "A large passenger jet on the runway either just landed or is about to land.",
+    "ground_truth": "An airplane on the runway either just landed or ready to take off."
+  },
+  {
+    "image_id": 469192,
+    "caption": "A truck parked in a field with a bunch of bananas on the hood.",
+    "ground_truth": "A car is parked on dry grass with kites overhead."
+  },
+  {
+    "image_id": 44652,
+    "caption": "A small plane flying through a cloudy sky.",
+    "ground_truth": "A flying plane with smoke trailing behind it."
+  },
+  {
+    "image_id": 210502,
+    "caption": "A train car with a door to the outside world on the side of it.",
+    "ground_truth": "Part of train car with a door to the rear connected to the car behind it"
+  },
+  {
+    "image_id": 298396,
+    "caption": "A kitchen with a dining room table in the middle.",
+    "ground_truth": "Kitchen area with counter top space and dining room table. "
+  },
+  {
+    "image_id": 187513,
+    "caption": "A bathroom with a white toilet and green walls.",
+    "ground_truth": "A bathroom with a sliding shower door next to a toilet."
+  },
+  {
+    "image_id": 552883,
+    "caption": "A kitchen with a green wall and a sink with a marble counter top.",
+    "ground_truth": "A view of a kitchen with cabinets, a sink and a clothes washer."
+  },
+  {
+    "image_id": 228214,
+    "caption": "A man in a military uniform is looking at his cell phone.",
+    "ground_truth": "A Marine that is looking at his cell phone."
+  },
+  {
+    "image_id": 453634,
+    "caption": "A toilet with a shiny seat in a small bathroom with a shower curtain that has been painted gold.",
+    "ground_truth": "A bathroom with a toilette with it's seat down."
+  },
+  {
+    "image_id": 201775,
+    "caption": "A clean bathroom with urinals and a sink next to a mirror.",
+    "ground_truth": "A bathroom with two urinals and a sink."
+  },
+  {
+    "image_id": 391375,
+    "caption": "A woman sitting on a stone bench in front of a stone wall.",
+    "ground_truth": "A girl sitting on a bench in front of a stone wall."
+  },
+  {
+    "image_id": 557501,
+    "caption": "A public bathroom with two urinals and a sink next to a mirror.",
+    "ground_truth": "A bathroom is very colorful with blue yellow and red."
+  },
+  {
+    "image_id": 435880,
+    "caption": "A kitchen with a red wall and a white refrigerator next to a sink.",
+    "ground_truth": "A refrigerator next to a red wall in the kitchen. "
+  },
+  {
+    "image_id": 555050,
+    "caption": "A car driving down a city street past a furniture store with a cow statue in the middle of the street.",
+    "ground_truth": "A car driving in an intersection, past a furniture shop. "
+  },
+  {
+    "image_id": 466085,
+    "caption": "A bathroom that is under construction with pipes in the floor and a toilet in the corner.",
+    "ground_truth": "A bathroom that has been gutted with the shower basin the only thing left."
+  },
+  {
+    "image_id": 442009,
+    "caption": "A large bathroom with a white claw foot tub next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a large mirror next to a sink with a marble counter top and a",
+    "ground_truth": "a bathroom with a bath tub near windows"
+  },
+  {
+    "image_id": 127987,
+    "caption": "A bobble head of a man in a baseball uniform next to a computer monitor on a desk.",
+    "ground_truth": "A baseball player bobble head next to two computer monitors on a desk."
+  },
+  {
+    "image_id": 368335,
+    "caption": "A horse is walking in between two cars in a parking lot.",
+    "ground_truth": "a brown horse is walking in between two cars"
+  },
+  {
+    "image_id": 423798,
+    "caption": "A city street at night is lit up by street lights and a traffic signal.",
+    "ground_truth": "A street at night is lit up by streetlights."
+  },
+  {
+    "image_id": 140420,
+    "caption": "A motorcycle parked on a dirt road next to a river in a forest.",
+    "ground_truth": "A motorcycle is parked on a dirt road in a forest."
+  },
+  {
+    "image_id": 204186,
+    "caption": "A man on a red four wheeler in a race track.",
+    "ground_truth": "Racers riding four wheelers while a crowd watches."
+  },
+  {
+    "image_id": 40471,
+    "caption": "A kitchen with a stove top oven next to a window.",
+    "ground_truth": "An older picture of a large kitchen with white appliances."
+  },
+  {
+    "image_id": 10363,
+    "caption": "A cat standing on top of a car in a garage.",
+    "ground_truth": "A gray cat standing on top of a black car."
+  },
+  {
+    "image_id": 173008,
+    "caption": "A man wearing a Hawaiian shirt eating a banana in a kitchen.",
+    "ground_truth": "A man in a tropical print shirt with glasses and long hair is eating a banana."
+  },
+  {
+    "image_id": 452793,
+    "caption": "A kitchen with a granite counter top and a stainless steel refrigerator.",
+    "ground_truth": "A kitchen with a granite counter top and faucet."
+  },
+  {
+    "image_id": 456865,
+    "caption": "A large passenger jet sitting on top of an air port runway",
+    "ground_truth": "An airplane just landed on the runway "
+  },
+  {
+    "image_id": 504711,
+    "caption": "A fork rests on a plate next to a slice of chocolate cake.",
+    "ground_truth": "A fork rests on a plate next to a piece of cake."
+  },
+  {
+    "image_id": 288584,
+    "caption": "A giraffe costume is displayed in a park next to a fence.",
+    "ground_truth": "A person dressed as a giraffe carrying a bullhorn."
+  },
+  {
+    "image_id": 551304,
+    "caption": "A toilet with a gold and white pattern on the seat and lid.",
+    "ground_truth": "A white and gold fancy toilet and stainless trash can."
+  },
+  {
+    "image_id": 276284,
+    "caption": "A motorcycle parked in a parking lot next to a white line.",
+    "ground_truth": "A motorcycle is parked in a parking lot."
+  },
+  {
+    "image_id": 103548,
+    "caption": "A herd of sheep traveling down a country road with a man in the middle of it.",
+    "ground_truth": "A herd of animals traveling down a country road surrounded by a lush green landscape."
+  },
+  {
+    "image_id": 226408,
+    "caption": "A young girl laying on a bed with her arms extended in the air.",
+    "ground_truth": "Child laying down with arms extended in the air."
+  },
+  {
+    "image_id": 558073,
+    "caption": "A cat sitting in a bathtub next to a shower curtain.",
+    "ground_truth": "a cat sitting in a bathtub not looking amused"
+  },
+  {
+    "image_id": 102411,
+    "caption": "A motorcycle parked near a parking lot near a beach.",
+    "ground_truth": "Two people riding a motorcycle to the beach."
+  },
+  {
+    "image_id": 48924,
+    "caption": "A motorcycle parked near a tent in a field.",
+    "ground_truth": "A dirt bike parked near a tent in the woods."
+  },
+  {
+    "image_id": 230008,
+    "caption": "A police officer sitting on a motorcycle in front of a car.",
+    "ground_truth": "a traffic motorcycle cop waits to give a ticket"
+  },
+  {
+    "image_id": 181666,
+    "caption": "A herd of goats and a man standing in front of them.",
+    "ground_truth": "a flock of goats and some men watching them"
+  },
+  {
+    "image_id": 543047,
+    "caption": "A kitchen with a dining room table in a small apartment.",
+    "ground_truth": "A scene of an apartment with a dining table and a couple of couches."
+  },
+  {
+    "image_id": 565391,
+    "caption": "A cat laying on the hood of a jeep next to a fence.",
+    "ground_truth": "A jeep with a dead bird on the windshield."
+  },
+  {
+    "image_id": 485802,
+    "caption": "A jet leaving a trail in the sky behind it.",
+    "ground_truth": "An airplane leaving a trail in the sky."
+  },
+  {
+    "image_id": 86220,
+    "caption": "A city street with a trolley car next to a fence.",
+    "ground_truth": "A car and a public transit vehicle on a road."
+  },
+  {
+    "image_id": 412894,
+    "caption": "A group of people walking around a metro station in a city.",
+    "ground_truth": "Dozens of people walking around a metro area"
+  },
+  {
+    "image_id": 99054,
+    "caption": "A large passenger jet sitting on top of an airport runway next to another plane.",
+    "ground_truth": "some planes on an air port run way"
+  },
+  {
+    "image_id": 26564,
+    "caption": "A computer desk with a monitor and keyboard in a small office cubicle.",
+    "ground_truth": "An office desk with a row of books and a desktop computer and laptop computer on the desk."
+  },
+  {
+    "image_id": 62025,
+    "caption": "A bathroom sink with a marble counter top and a mirror next to a toilet with a marble counter top.",
+    "ground_truth": "An image of a hotel bathroom that is ugly."
+  },
+  {
+    "image_id": 489091,
+    "caption": "A bathroom sink with a marble counter top and a mirror next to a toilet.",
+    "ground_truth": "A residential bathroom has a modern motel look with upgraded fixtures and accessories."
+  },
+  {
+    "image_id": 155154,
+    "caption": "A toilet with a seat that is decorated like a pink elephant.",
+    "ground_truth": "The bathroom is small and white and gray."
+  },
+  {
+    "image_id": 71711,
+    "caption": "A large airplane museum with old war planes on display.",
+    "ground_truth": "A large airplane museum with old war planes."
+  },
+  {
+    "image_id": 152771,
+    "caption": "A bicycle parked in a parking lot near a tree.",
+    "ground_truth": "A bike in the middle of an empty parking lot next to trees"
+  },
+  {
+    "image_id": 437392,
+    "caption": "A pink monster with a pink toilet next to it in a small bathroom.",
+    "ground_truth": "A toilet that is decorated like a pink stuffed animal"
+  },
+  {
+    "image_id": 571804,
+    "caption": "A display of porcelain pieces in a museum.",
+    "ground_truth": "Ten porcelain pieces with floral patterns painted on them."
+  },
+  {
+    "image_id": 78404,
+    "caption": "A black and white photo of a woman sitting on a park bench next to another woman.",
+    "ground_truth": "Three women sitting on a park bench next to each other."
+  },
+  {
+    "image_id": 308631,
+    "caption": "A motorcycle is parked in a parking lot next to a fence by a group of people.",
+    "ground_truth": "People stand around an antique motorcycle in a grassy area."
+  },
+  {
+    "image_id": 423971,
+    "caption": "A toilet with a built in seat and a seat cover in a small bathroom with a sink and a mirror.",
+    "ground_truth": "A toilet with an illuminated seat in a restroom."
+  },
+  {
+    "image_id": 304560,
+    "caption": "A black cat sitting in a grassy area next to a stone wall.",
+    "ground_truth": "A black ct with green eyes sitting in the sun."
+  },
+  {
+    "image_id": 221708,
+    "caption": "A kitchen with a dining room table and a white refrigerator next to a wooden wall.",
+    "ground_truth": "Lights shine on a wooden dining room table."
+  },
+  {
+    "image_id": 26204,
+    "caption": "A city street with a bus and lots of traffic next to a building with a sign that says Gold Plumbing.",
+    "ground_truth": "A street filled with lots of traffic next to tall buildings."
+  },
+  {
+    "image_id": 85576,
+    "caption": "A toilet with a roll of toilet paper on the tank next to a trash bag.",
+    "ground_truth": "A commercial bathroom stall with empty toilet paper holders."
+  },
+  {
+    "image_id": 153217,
+    "caption": "A motorcycle parked next to a brick building near a grassy area.",
+    "ground_truth": "a black cat standing in front of a motorcycle"
+  },
+  {
+    "image_id": 270066,
+    "caption": "A motorcycle parked next to a white truck in front of a gas station.",
+    "ground_truth": "A motorcycle is parked near a puddle and a van."
+  },
+  {
+    "image_id": 348708,
+    "caption": "A banana sitting next to a bowl of food on a wooden table.",
+    "ground_truth": "The banana is laying next to an almost empty bowl."
+  },
+  {
+    "image_id": 224051,
+    "caption": "A bike parked near a concrete barrier next to a road.",
+    "ground_truth": "A bike is perched on a concrete girder on the road."
+  },
+  {
+    "image_id": 163746,
+    "caption": "A young woman standing in the shallow water at the beach with her feet in the sand.",
+    "ground_truth": "A pretty young girl standing next to another pretty young girl on a beach."
+  }
+]
