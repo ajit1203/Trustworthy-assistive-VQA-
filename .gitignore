@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Large data files — download via scripts/download_coco.py
+data/val2017/
+data/val2017_images.zip
+data/annotations/
+data/annotations.zip
+
+# Model weights & LoRA checkpoints — too large for git
+checkpoints/
+
+# Claude Code internal
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

@@ -1,0 +1,15 @@
+mlx
+mlx-vlm
+mlx-lm
+transformers
+datasets
+tqdm
+requests
+pycocotools
+git+https://github.com/salaniz/pycocoevalcap.git
+pillow
+pandas
+matplotlib
+tabulate
+sacrebleu
+rouge-score
