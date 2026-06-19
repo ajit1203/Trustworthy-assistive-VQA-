@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Qualitative Results: Base vs Fine-tuned LLaVA</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 1100px; margin: 2em auto; }
+    h1 { color: #333; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 2em; }
+    th { background: #2c3e50; color: #fff; padding: 10px; }
+    td { border: 1px solid #ddd; padding: 10px; vertical-align: top; }
+    td img { max-width: 200px; border-radius: 4px; }
+    .gt { color: #27ae60; font-style: italic; }
+    .base { color: #2980b9; }
+    .ft   { color: #c0392b; font-weight: bold; }
+  </style>
+</head>
+<body>
+<h1>Qualitative Results: Base vs. Fine-tuned LLaVA</h1>
+<table>
+  <tr>
+    <th>Image</th>
+    <th>Ground Truth</th>
+    <th>Base LLaVA</th>
+    <th>Fine-tuned LLaVA</th>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000453634.jpg" alt="img 453634"><br><small>ID 453634</small></td>
+    <td class="gt">A bathroom with a toilette with it's seat down.</td>
+    <td class="base">The image depicts a small, compact bathroom with a focus on a toilet and a sink. Here is a detailed description:
+
+1. **Toilet**: The toilet is white and appears to be made of ceramic or porcelain. It has a standard design with a closed lid and a cistern above it. The cistern is mounted on the wall and has a flush handle on the right side. The toilet is positioned against the wall, with the seat down.
+
+2. **Sink**: There is a white sink located to the right of the toilet. The sink has a modern design with a single faucet and a mirror above it. The faucet is silver and appears to be made of metal. The sink is placed on a countertop that is made</td>
+    <td class="ft">A toilet with a shiny seat in a small bathroom with a shower curtain that has been painted gold.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000223747.jpg" alt="img 223747"><br><small>ID 223747</small></td>
+    <td class="gt">a man sleeping with his cat next to him</td>
+    <td class="base">The image depicts a person lying down, seemingly asleep, with their head resting on a pillow. The person is wearing a dark-colored shirt and appears to be in a relaxed state, possibly asleep. The background includes a wall with a reddish hue, suggesting a warm, possibly indoor setting. There is also a piece of clothing, possibly a pair of jeans, hanging or draped over the person's body. The overall scene conveys a sense of tranquility and rest.</td>
+    <td class="ft">A man sleeping with his cat next to him.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000102411.jpg" alt="img 102411"><br><small>ID 102411</small></td>
+    <td class="gt">Two people riding a motorcycle to the beach.</td>
+    <td class="base">The image depicts a coastal scene with a couple of people riding a motorcycle on a road near the beach. The motorcycle is parked on the side of the road, and the riders are wearing helmets. The beach is visible in the background, with waves crashing onto the shore. There are several people in the background, some standing and others sitting on rocks or benches. 
+
+The road appears to be a parking area or a beachside parking lot, as there are cars parked along the side of the road. The weather seems to be clear, and the lighting suggests it is daytime. The overall atmosphere of the image is relaxed and leisurely, with people enjoying their time near the ocean.</td>
+    <td class="ft">A motorcycle parked near a parking lot near a beach.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000221708.jpg" alt="img 221708"><br><small>ID 221708</small></td>
+    <td class="gt">Lights shine on a wooden dining room table.</td>
+    <td class="base">The image depicts a cozy, wooden-laden kitchen and dining area. The kitchen features a wooden countertop with a white refrigerator positioned against the wall. The refrigerator is white and has a simple design, with a small window above it, allowing some natural light to enter. The cabinets are wooden, matching the overall rustic and warm aesthetic of the room.
+
+In the center of the room, there is a wooden dining table with four wooden chairs around it. The chairs have a traditional design with straight backs and wooden seats. The table is set with a few items, including a vase with flowers and a few other decorative elements. The floor is covered with brown tiles, which complement the wooden elements of the room.
+
+The walls are made of wooden panels, adding</td>
+    <td class="ft">A kitchen with a dining room table and a white refrigerator next to a wooden wall.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000155154.jpg" alt="img 155154"><br><small>ID 155154</small></td>
+    <td class="gt">The bathroom is small and white and gray.</td>
+    <td class="base">The image depicts a compact, enclosed bathroom compartment, likely found in a vehicle or a small space. The compartment is white and appears to be made of metal or plastic, with a clean and organized design. 
+
+The primary feature of the compartment is a toilet, which is mounted on the wall. The toilet has a white seat and lid, and there are two rolls of toilet tissue on the left side of the toilet. The toilet is equipped with a cistern on the right side, which is also white and has a handle for flushing. 
+
+Above the toilet, there are several compartments with labels indicating different functions. These compartments include:
+1. "WET TRASH" - This compartment is likely for disposing of wet waste, such as food</td>
+    <td class="ft">A toilet with a seat that is decorated like a pink elephant.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000040471.jpg" alt="img 40471"><br><small>ID 40471</small></td>
+    <td class="gt">An older picture of a large kitchen with white appliances.</td>
+    <td class="base">The image depicts a well-lit, cozy kitchen with a vintage aesthetic. The kitchen features white cabinetry, which is both functional and visually appealing. The cabinets are adorned with various kitchen items, including a toaster oven, a coffee maker, and a few other small appliances. 
+
+A prominent feature of the kitchen is the large window with white blinds, allowing natural light to flood the space. The window is flanked by white trim, adding to the room's classic look. Above the window, there is a ceiling fan with a decorative light fixture, which adds a touch of elegance to the kitchen.
+
+The kitchen counter is equipped with a dishwasher, a sink, and various kitchen utensils and appliances. The counter is cluttered with various items, including</td>
+    <td class="ft">A kitchen with a stove top oven next to a window.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000071711.jpg" alt="img 71711"><br><small>ID 71711</small></td>
+    <td class="gt">A large airplane museum with old war planes.</td>
+    <td class="base">The image depicts a large, open-air hangar filled with vintage military aircraft. The hangar is spacious and well-lit, with high ceilings supported by large, white beams. The aircraft on display are two World War II-era planes, likely B-17 Flying Fortresses, identifiable by their distinctive fuselage shape and propellers.
+
+The hangar is equipped with various displays and informational elements. There are several banners hanging from the ceiling, each bearing the letters "C" and "B" along with numbers, likely indicating the aircraft's serial numbers. The aircraft are prominently displayed, with one on the left side of the image and the other on the right. The engines of the planes are visible, showcasing the aircraft's historical significance.
+
+In</td>
+    <td class="ft">A large airplane museum with old war planes on display.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000423971.jpg" alt="img 423971"><br><small>ID 423971</small></td>
+    <td class="gt">A toilet with an illuminated seat in a restroom.</td>
+    <td class="base">The image depicts a modern, compact bathroom with a focus on a toilet. The toilet is white and appears to be a smart toilet, as indicated by the visible control panel on the side. The control panel is rectangular and has a digital display, likely showing the time or other relevant information. The toilet seat is raised, revealing the bowl inside.
+
+To the left of the toilet, there is a roll of toilet tissue, which is cylindrical and appears to be made of a metallic or copper-colored material. Next to the tissue, there is a brown cylindrical object that could be a trash can or a holder for a trash bag. 
+
+On the right side of the toilet, there is a small, rectangular mirror with a metallic frame. The mirror has a</td>
+    <td class="ft">A toilet with a built in seat and a seat cover in a small bathroom with a sink and a mirror.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000348708.jpg" alt="img 348708"><br><small>ID 348708</small></td>
+    <td class="gt">The banana is laying next to an almost empty bowl.</td>
+    <td class="base">The image depicts a wooden table with a white bowl containing a few small, brownish objects, possibly nuts or seeds, and a ripe banana. The bowl is placed on the table, and the banana is leaning against it. The table surface appears to be made of wood, with a natural grain pattern visible. The bowl is empty, and the contents are scattered around the bowl, suggesting that they were recently consumed. The banana is partially peeled, revealing its yellow flesh and brownish interior. The overall scene suggests a casual, everyday setting, possibly after a meal or snack.</td>
+    <td class="ft">A banana sitting next to a bowl of food on a wooden table.</td>
+  </tr>
+  <tr>
+    <td><img src="../data/val2017/000000555050.jpg" alt="img 555050"><br><small>ID 555050</small></td>
+    <td class="gt">A car driving in an intersection, past a furniture shop. </td>
+    <td class="base">The image depicts a street scene in an urban area, likely in a European city given the architecture and signage. The focal point of the image is a storefront with a sign that reads "The Old Furniture Shop." The shop has a classic, vintage aesthetic with a yellow and blue facade, featuring large windows and a sign that includes the words "Strip Pine" and "Open." The shop appears to be a second-hand furniture store, as indicated by the sign and the presence of various furniture items on display.
+
+In the foreground, there is a silver car driving on the street, which is a typical sight in urban areas. The car is positioned on the left side of the image, and it appears to be in motion, heading towards the right side of</td>
+    <td class="ft">A car driving down a city street past a furniture store with a cow statue in the middle of the street.</td>
+  </tr>
+</table>
+</body>
+</html>

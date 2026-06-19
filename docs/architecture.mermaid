@@ -1,0 +1,38 @@
+graph TD
+    subgraph "Data Layer"
+        COCO["COCO 2017 Dataset"]
+        IMG["Input Image (Scientific/General)"]
+    end
+
+    subgraph "Training Pipeline (Refined)"
+        MLX["MLX Framework (Apple Silicon)"]
+        LoRA["LoRA Adapter (Qwen2-VL-2B)"]
+        MLX --> LoRA
+        COCO --> MLX
+    end
+
+    subgraph "Inference Architecture (D3)"
+        subgraph "Qwen2-VL-2B Model"
+            VE["Vision Encoder (CLIP/ViT)"]
+            PROJ["Multimodal Projection (MLP)"]
+            LLM["Qwen2-2B Language Model"]
+            VE --> PROJ
+            PROJ --> LLM
+        end
+    end
+
+    subgraph "User Interface (Usability)"
+        ST["Streamlit Web App (Wide Layout)"]
+        SIDE["Side-by-Side Comparison"]
+        SYNC["Stream Sync & Fallback Logic"]
+        USER["End User"]
+        
+        ST --> SIDE
+        ST --> SYNC
+        USER --> ST
+    end
+
+    IMG --> VE
+    LoRA -.-> LLM
+    LLM --> ST
+    SYNC -- "Unanswerable fallback" --> ST
